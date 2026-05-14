@@ -1,0 +1,18 @@
+# Build directories
+build/
+out/
+bin/
+
+# Model files
+*.gguf
+*.bin
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.vs/
+*.suo
+*.user
